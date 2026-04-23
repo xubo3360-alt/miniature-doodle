@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 页面标题 -->
+    <title>Demo - 简单静态网页</title>
+    <!-- 外部 CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- 引入图标字体（可选，用来显示汉堡图标） -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<!-- ====================== Header ====================== -->
+<header class="header">
+    <div class="logo">MySite</div>
+    <nav class="nav" id="nav">
+        <a href="#home">首页</a>
+        <a href="#about">关于</a>
+        <a href="#services">服务</a>
+        <a href="#contact">联系</a>
+    </nav>
+    <!-- 汉堡按钮，移动端可点击展开/收起导航 -->
+    <span class="material-icons menu-icon" id="menuBtn">menu</span>
+</header>
+
+<!-- ====================== Hero（轮播） ====================== -->
+<section class="hero" id="home">
+    <div class="slides">
+        <div class="slide active">
+            <img src="https://picsum.photos/1200/400?random=1" alt="轮播1">
+            <div class="caption">欢迎来到我们的站点！</div>
+        </div>
+        <div class="slide">
+            <img src="https://picsum.photos/1200/400?random=2" alt="轮播2">
+            <div class="caption">高质量产品，值得信赖</div>
+        </div>
+        <div class="slide">
+            <img src="https://picsum.photos/1200/400?random=3" alt="轮播3">
+            <div class="caption">立即联系我们获取更多信息</div>
+        </div>
+    </div>
+    <!-- 左右箭头 -->
+    <span class="arrow left" id="prev">&#10094;</span>
+    <span class="arrow right" id="next">&#10095;</span>
+</section>
+
+<!-- ====================== Main Content ====================== -->
+<main class="container">
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>关于我们</h2>
+        <p>我们是一家专注于前端技术的小团队，致力于用简洁、易用的方式帮助企业和个人实现线上价值。</p>
+    </section>
+
+    <!-- Services / Cards -->
+    <section class="services" id="services">
+        <h2>我们的服务</h2>
+        <div class="card-grid">
+            <div class="card">
+                <img src="https://picsum.photos/200/150?random=11" alt="服务1">
+                <h3>小工具</h3>
+                <p>随便弄弄</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/150?random=12" alt="服务2">
+                <h3>小游戏</h3>
+                <p>随便玩玩</p>
+            </div>
+            <div class="card">
+                <img src="https://picsum.photos/200/150?random=13" alt="服务3">
+                <h3>小作文</h3>
+                <p>随便写写</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+        <h2>联系我</h2>
+        <form id="contactForm">
+            <label for="name">姓名：</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">邮箱：</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="msg">留言：</label>
+            <textarea id="msg" name="msg" rows="4" required></textarea>
+
+            <button type="submit">提交</button>
+        </form>
+    </section>
+
+</main>
+
+<!-- ====================== Footer ====================== -->
+<footer class="footer">
+    © 2026 MySite. All Rights Reserved.
+</footer>
+
+<!-- 外部 JS -->
+<script src="app.js"></script>
+</body>
+</html>
